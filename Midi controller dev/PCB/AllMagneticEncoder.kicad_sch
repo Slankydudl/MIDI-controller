@@ -1,0 +1,54 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a82581e9-a9a0-4944-a3ff-5f5f6684bd26")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 16.51 20.32)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "641d32d7-fb71-4504-83da-79bc0663d06e")
+		(property "Sheetname" "Magnetic Encoder0"
+			(at 16.51 19.6084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Magnetic Encoder Ind.kicad_sch"
+			(at 16.51 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/0e4dc124-54f3-4fad-a806-5223b01dc726"
+					(page "6")
+				)
+			)
+		)
+	)
+)

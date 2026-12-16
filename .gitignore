@@ -1,0 +1,50 @@
+# Local settings and caches
+*.kicad_prl
+fp-info-cache
+
+# Local git-based history FOR KICAD
+.history*/
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+*.kicad_prl
+*-backups/
+
+# Backups, autosaves, and lock files
+*-backups/
+**/*-backups/*.zip
+*-bak
+*-bak*
+*.bak
+*.bck
+*.000
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-save.pro
+*-save.kicad_pcb
+*-cache*
+*~
+~*
+~*.lck
+_autosave-*
+\#auto_saved_files\#
+\#auto_saved_files#
+*.tmp
+*_restore_backup*
+*place_footprint*
+*jlcpcb
+
+# Exported netlists and autorouter files
+*.net
+*.dsn
+*.ses
+
+# Exported BOM files
+*.xml
+*.csv
+
+# fabrication outputs
+*production/
+*.zip

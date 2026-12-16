@@ -1,0 +1,7039 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "238dc687-29fa-46cc-8d26-282e6b894d03")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 20.32 152.4) (xy 20.32 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00c0942b-0c6d-4de7-95f9-39068a57716b")
+	)
+	(wire
+		(pts
+			(xy 44.45 39.37) (xy 53.34 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "019759c8-640b-4ae5-aca9-4f47bc65a72d")
+	)
+	(wire
+		(pts
+			(xy 72.39 58.42) (xy 72.39 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "023bd3ad-7f5c-4904-a6a5-10ffa2884e84")
+	)
+	(wire
+		(pts
+			(xy 78.74 223.52) (xy 72.39 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03420fe7-f64e-474e-97bc-686cea4f949b")
+	)
+	(wire
+		(pts
+			(xy 77.47 55.88) (xy 78.74 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0477952c-cf26-44c4-9683-670187ece86e")
+	)
+	(wire
+		(pts
+			(xy 72.39 138.43) (xy 78.74 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04aae237-238b-4a7b-9a4b-e04395639491")
+	)
+	(wire
+		(pts
+			(xy 76.2 135.89) (xy 76.2 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0603f563-25db-4ae0-b110-91ecf47464a9")
+	)
+	(wire
+		(pts
+			(xy 104.14 53.34) (xy 96.52 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06fa4ef6-5762-47b0-8f63-0874d9cd232a")
+	)
+	(wire
+		(pts
+			(xy 71.12 53.34) (xy 71.12 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0837f8ba-b5fd-459f-b2fc-37c2171949fe")
+	)
+	(wire
+		(pts
+			(xy 21.59 91.44) (xy 21.59 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08e3834c-34e0-496e-9e3b-2452f492c44d")
+	)
+	(wire
+		(pts
+			(xy 44.45 213.36) (xy 44.45 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08f314d7-4544-4d91-ab42-daee9567849a")
+	)
+	(wire
+		(pts
+			(xy 21.59 25.4) (xy 27.94 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0989a295-7b1e-49ad-ae0d-7860e81c3c1a")
+	)
+	(wire
+		(pts
+			(xy 21.59 25.4) (xy 21.59 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a1d627d-6a82-482f-b370-ac3baf334ba6")
+	)
+	(wire
+		(pts
+			(xy 78.74 157.48) (xy 72.39 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a919a77-9258-4f46-91be-462eb39b0ef4")
+	)
+	(wire
+		(pts
+			(xy 50.8 83.82) (xy 53.34 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b126f78-7cfe-4101-add2-64923c1fd6fb")
+	)
+	(wire
+		(pts
+			(xy 71.12 100.33) (xy 78.74 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b286506-e834-43e6-afc8-a7d4505ef009")
+	)
+	(wire
+		(pts
+			(xy 101.6 201.93) (xy 101.6 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d203a6e-6e8b-4318-a3b5-5c7b1c616d64")
+	)
+	(wire
+		(pts
+			(xy 53.34 135.89) (xy 50.8 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0db5d5af-9e52-4af2-a791-5c1ceefa31be")
+	)
+	(wire
+		(pts
+			(xy 104.14 201.93) (xy 101.6 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0de24114-d989-4991-9a12-450f05e46f87")
+	)
+	(wire
+		(pts
+			(xy 20.32 34.29) (xy 27.94 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f13d4d6-d2ed-4bc7-b440-91b08b4cb17a")
+	)
+	(wire
+		(pts
+			(xy 46.99 229.87) (xy 69.85 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11a18284-99b1-4b37-bb82-601d6f6fc548")
+	)
+	(wire
+		(pts
+			(xy 97.79 171.45) (xy 104.14 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "123693f7-c96b-4c71-ada7-860a3870622e")
+	)
+	(wire
+		(pts
+			(xy 104.14 86.36) (xy 96.52 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12e63644-755f-4314-9604-324ac2c91426")
+	)
+	(wire
+		(pts
+			(xy 78.74 152.4) (xy 71.12 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "153ee95a-ff44-4e17-b402-89997f799064")
+	)
+	(wire
+		(pts
+			(xy 20.32 22.86) (xy 27.94 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "154166de-8d81-47e8-9496-c17c0e7982d9")
+	)
+	(wire
+		(pts
+			(xy 95.25 39.37) (xy 104.14 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15e3f80b-be7c-4933-9019-835e18240086")
+	)
+	(wire
+		(pts
+			(xy 45.72 199.39) (xy 53.34 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "171973dd-69ba-4adb-b346-512789c80f59")
+	)
+	(wire
+		(pts
+			(xy 52.07 187.96) (xy 53.34 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "175109a5-a555-4700-b1e0-33a74659257f")
+	)
+	(wire
+		(pts
+			(xy 43.18 34.29) (xy 53.34 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17b0cb47-b05c-49e4-a1ee-d7e704e27d9b")
+	)
+	(wire
+		(pts
+			(xy 96.52 119.38) (xy 96.52 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18376c6a-d3a1-4f24-9fed-5bf27327bd1c")
+	)
+	(wire
+		(pts
+			(xy 50.8 215.9) (xy 53.34 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "192e3af4-9c59-4029-8e33-7dd589932c1a")
+	)
+	(wire
+		(pts
+			(xy 46.99 204.47) (xy 53.34 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "196999b6-2051-4e1c-98f0-a0641aabb0b7")
+	)
+	(wire
+		(pts
+			(xy 53.34 91.44) (xy 46.99 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b217524-a9b2-4f0a-931c-9a191ff5d395")
+	)
+	(wire
+		(pts
+			(xy 101.6 182.88) (xy 104.14 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bbfabe2-7da5-495e-b7b2-6e78979a042c")
+	)
+	(wire
+		(pts
+			(xy 78.74 168.91) (xy 76.2 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c25c955-4796-4e1b-b578-3584d2c27692")
+	)
+	(wire
+		(pts
+			(xy 78.74 41.91) (xy 77.47 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c5c32b1-cfb7-4a04-aba4-7a3d47f2d363")
+	)
+	(wire
+		(pts
+			(xy 25.4 36.83) (xy 25.4 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c93d3a2-5b7d-4c5e-b3f8-cc00580855b4")
+	)
+	(wire
+		(pts
+			(xy 53.34 58.42) (xy 46.99 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d57a44d-1d39-4324-b727-d4de9efd57e0")
+	)
+	(wire
+		(pts
+			(xy 78.74 74.93) (xy 77.47 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e9971ad-8928-4828-9792-ab7a5bdad656")
+	)
+	(wire
+		(pts
+			(xy 101.6 116.84) (xy 104.14 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20a8b4c4-0035-4f64-b55e-173a5ec97753")
+	)
+	(wire
+		(pts
+			(xy 93.98 34.29) (xy 104.14 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23516e94-0639-42db-b4c8-c3200d3a4a1e")
+	)
+	(wire
+		(pts
+			(xy 76.2 201.93) (xy 76.2 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2388b1f2-f9c0-414e-9cb1-7909031786bb")
+	)
+	(wire
+		(pts
+			(xy 27.94 140.97) (xy 26.67 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23d09367-5f8e-41a1-9538-8c1b63415946")
+	)
+	(wire
+		(pts
+			(xy 53.34 53.34) (xy 45.72 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "244af321-c8f8-455a-817a-2404e4b58753")
+	)
+	(wire
+		(pts
+			(xy 20.32 201.93) (xy 20.32 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25014dfa-aa69-4547-b9e1-9dd81f79b5ed")
+	)
+	(wire
+		(pts
+			(xy 102.87 55.88) (xy 104.14 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "263eeca1-0cd9-4f33-ba18-266c6c0adced")
+	)
+	(wire
+		(pts
+			(xy 53.34 190.5) (xy 46.99 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "266767ad-e6ce-4d35-bc02-e377818e15a5")
+	)
+	(wire
+		(pts
+			(xy 53.34 173.99) (xy 52.07 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "287310ee-bf16-4f1d-aefd-0abfaa65b70c")
+	)
+	(wire
+		(pts
+			(xy 96.52 166.37) (xy 104.14 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "288526cf-f481-456d-9c83-d0198dbcd153")
+	)
+	(wire
+		(pts
+			(xy 21.59 105.41) (xy 27.94 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28ddff42-2198-472e-a520-04a10f5281d1")
+	)
+	(wire
+		(pts
+			(xy 71.12 166.37) (xy 78.74 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29a05794-90a4-4b2a-a2aa-6773b4a9f68b")
+	)
+	(wire
+		(pts
+			(xy 76.2 102.87) (xy 76.2 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f3b913-995d-4b15-82b9-0b4417dbec20")
+	)
+	(wire
+		(pts
+			(xy 46.99 157.48) (xy 46.99 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a517654-d615-4e1a-91e5-3d2f4d5ff048")
+	)
+	(wire
+		(pts
+			(xy 53.34 102.87) (xy 50.8 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a766393-f9f1-4fa7-b7d9-221c2e30d7c9")
+	)
+	(wire
+		(pts
+			(xy 71.12 152.4) (xy 71.12 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b6c37a7-e175-4947-a733-3506f69dee49")
+	)
+	(wire
+		(pts
+			(xy 25.4 102.87) (xy 25.4 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d72553f-1186-4d76-8014-0b38b58c6baf")
+	)
+	(wire
+		(pts
+			(xy 72.39 204.47) (xy 78.74 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e97b9cc-2e55-4856-ba6c-d589bf5c367e")
+	)
+	(wire
+		(pts
+			(xy 27.94 41.91) (xy 26.67 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "302017ca-19c6-453f-ae0a-3d5ff2f72838")
+	)
+	(wire
+		(pts
+			(xy 77.47 41.91) (xy 77.47 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3020818a-d539-4492-848d-0dcea38c5d69")
+	)
+	(wire
+		(pts
+			(xy 27.94 119.38) (xy 20.32 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "304e70f0-7d36-44a9-8654-7c8d42763830")
+	)
+	(wire
+		(pts
+			(xy 27.94 201.93) (xy 20.32 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31bfa8d4-e26e-438c-9d11-2b4860ae8899")
+	)
+	(wire
+		(pts
+			(xy 46.99 58.42) (xy 46.99 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3487414c-30e1-4786-9925-01e8d7e9ee93")
+	)
+	(wire
+		(pts
+			(xy 52.07 207.01) (xy 52.07 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "352f1503-ce9f-46b6-9dd6-6b2915a25762")
+	)
+	(wire
+		(pts
+			(xy 21.59 157.48) (xy 21.59 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35a0137c-c861-420e-af59-1b3744166869")
+	)
+	(wire
+		(pts
+			(xy 102.87 187.96) (xy 104.14 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "361b6c92-8f6e-4812-b47c-4a362de7e461")
+	)
+	(wire
+		(pts
+			(xy 102.87 207.01) (xy 102.87 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "368f0a87-c541-4aea-978f-51d6b77ff659")
+	)
+	(wire
+		(pts
+			(xy 78.74 173.99) (xy 77.47 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36d84cce-7717-46dd-87ce-cfcce3f4d362")
+	)
+	(wire
+		(pts
+			(xy 68.58 228.6) (xy 68.58 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "381937ea-60db-49d3-9746-b4cc74d22dd3")
+	)
+	(wire
+		(pts
+			(xy 101.6 135.89) (xy 101.6 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3af3e276-33a5-4c02-8497-9e9fc3fa3a64")
+	)
+	(wire
+		(pts
+			(xy 46.99 223.52) (xy 46.99 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c5655a9-2de4-4a02-8d9d-b88368592a9a")
+	)
+	(wire
+		(pts
+			(xy 72.39 157.48) (xy 72.39 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cf4f01d-6a58-4157-9c8b-5929556f3fbb")
+	)
+	(wire
+		(pts
+			(xy 77.47 220.98) (xy 78.74 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e023ed6-c9a4-4f61-b2d6-b3fae778b1fc")
+	)
+	(wire
+		(pts
+			(xy 45.72 86.36) (xy 45.72 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e4e806e-5df8-4d10-9031-0f3a62d510fb")
+	)
+	(wire
+		(pts
+			(xy 27.94 157.48) (xy 21.59 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e80ce14-d085-46ef-9a62-728379abf579")
+	)
+	(wire
+		(pts
+			(xy 53.34 157.48) (xy 46.99 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ed12b5a-7fb1-4946-b3d2-d8ddaa9cb16b")
+	)
+	(wire
+		(pts
+			(xy 50.8 50.8) (xy 53.34 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f226868-c387-462a-86e5-157c159a57d4")
+	)
+	(wire
+		(pts
+			(xy 102.87 140.97) (xy 102.87 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f6cf725-6a53-434e-bccc-10c0553098c4")
+	)
+	(wire
+		(pts
+			(xy 52.07 74.93) (xy 52.07 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fc72e37-2860-4943-8a62-2c4f23ec700d")
+	)
+	(wire
+		(pts
+			(xy 101.6 102.87) (xy 101.6 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "400f47aa-9f98-40c6-b2a0-036eca3ab042")
+	)
+	(wire
+		(pts
+			(xy 26.67 107.95) (xy 26.67 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42192693-5a2d-45d3-a3a6-a47087f2b9e5")
+	)
+	(wire
+		(pts
+			(xy 45.72 185.42) (xy 45.72 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "464a3bd3-1598-46ef-9f1f-69fa16df15f8")
+	)
+	(wire
+		(pts
+			(xy 69.85 229.87) (xy 69.85 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46eb2429-9d6b-43d6-9114-a944f4513b47")
+	)
+	(wire
+		(pts
+			(xy 46.99 190.5) (xy 46.99 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4842ead6-7cf3-420b-8366-9548e0478f2d")
+	)
+	(wire
+		(pts
+			(xy 25.4 149.86) (xy 27.94 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "489a877d-6ba5-46c5-90fe-37ca4610a343")
+	)
+	(wire
+		(pts
+			(xy 46.99 138.43) (xy 53.34 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48fa1e80-8917-4726-a6e9-107624d8ac2b")
+	)
+	(wire
+		(pts
+			(xy 46.99 72.39) (xy 53.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49faff53-d98a-46cc-a6b5-155ae5d93d0b")
+	)
+	(wire
+		(pts
+			(xy 96.52 100.33) (xy 104.14 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b096a4c-0c61-4311-a3d1-b9aee47bdd70")
+	)
+	(wire
+		(pts
+			(xy 20.32 100.33) (xy 27.94 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5cb66b-d2db-46fe-a064-53cb029dc744")
+	)
+	(wire
+		(pts
+			(xy 45.72 228.6) (xy 68.58 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c17e872-77ba-43cd-a81e-b8eee07722fb")
+	)
+	(wire
+		(pts
+			(xy 76.2 182.88) (xy 78.74 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "502b5335-cbe7-4dd9-94ad-0638825f232b")
+	)
+	(wire
+		(pts
+			(xy 21.59 213.36) (xy 44.45 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50db3a74-8923-4028-9fc7-ba200bfbff83")
+	)
+	(wire
+		(pts
+			(xy 72.39 72.39) (xy 78.74 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "521f433d-4861-46fb-b109-4dca3abd6fd2")
+	)
+	(wire
+		(pts
+			(xy 77.47 107.95) (xy 77.47 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52634f79-b7aa-4581-a597-8af2582d9435")
+	)
+	(wire
+		(pts
+			(xy 27.94 190.5) (xy 21.59 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52a39f77-9594-4f42-b5f0-72fed0754baa")
+	)
+	(wire
+		(pts
+			(xy 21.59 58.42) (xy 21.59 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52f1f39c-b12b-4e6a-b613-02cb5f0d09bd")
+	)
+	(wire
+		(pts
+			(xy 53.34 168.91) (xy 50.8 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "544474c3-dd8c-4910-87fb-3c8538fd17de")
+	)
+	(wire
+		(pts
+			(xy 50.8 36.83) (xy 50.8 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55877cb7-2c17-47c2-ad54-761690d10e6e")
+	)
+	(wire
+		(pts
+			(xy 78.74 140.97) (xy 77.47 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55d6f9d0-ba31-40d5-85fb-6db01919f753")
+	)
+	(wire
+		(pts
+			(xy 104.14 157.48) (xy 97.79 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e1f23b-413e-4bd8-ba0b-24f29fb5a37d")
+	)
+	(wire
+		(pts
+			(xy 77.47 74.93) (xy 77.47 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "599f9b49-a35e-45de-be8b-f464c880e836")
+	)
+	(wire
+		(pts
+			(xy 97.79 157.48) (xy 97.79 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac0892e-80d1-4b90-a637-1a698c51c1fd")
+	)
+	(wire
+		(pts
+			(xy 104.14 74.93) (xy 102.87 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ac24d12-11ad-4c77-99af-9ee30439a5de")
+	)
+	(wire
+		(pts
+			(xy 102.87 41.91) (xy 102.87 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b045b61-eb62-4b07-a9bc-a1dcdaee3535")
+	)
+	(wire
+		(pts
+			(xy 76.2 116.84) (xy 78.74 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dca2e13-4b82-452d-838b-15b5844e5b53")
+	)
+	(wire
+		(pts
+			(xy 96.52 152.4) (xy 96.52 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "624a3740-d22f-43b8-95ff-d7312579c131")
+	)
+	(wire
+		(pts
+			(xy 53.34 201.93) (xy 50.8 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62740f3b-f8b1-4c1d-8692-53b523ff4860")
+	)
+	(wire
+		(pts
+			(xy 52.07 55.88) (xy 53.34 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63076a98-c95d-4d7e-a72d-19a772667a34")
+	)
+	(wire
+		(pts
+			(xy 78.74 207.01) (xy 77.47 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "634f5a74-1663-46cc-87b5-bbf21089b0eb")
+	)
+	(wire
+		(pts
+			(xy 96.52 199.39) (xy 104.14 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "658265cc-bb42-437b-a8b1-4a49fb21f70d")
+	)
+	(wire
+		(pts
+			(xy 104.14 152.4) (xy 96.52 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65859a18-3441-4d7c-9c40-68347f010436")
+	)
+	(wire
+		(pts
+			(xy 71.12 119.38) (xy 71.12 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66c80593-921f-4bde-a62e-818e0a70efc9")
+	)
+	(wire
+		(pts
+			(xy 46.99 171.45) (xy 53.34 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66f85c46-1ff9-49ea-96e5-417393947b38")
+	)
+	(wire
+		(pts
+			(xy 50.8 116.84) (xy 53.34 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6757001a-568d-4e3c-8d16-7d0850babb89")
+	)
+	(wire
+		(pts
+			(xy 78.74 69.85) (xy 76.2 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67759efa-f135-4710-aa6a-f3dfe4f30871")
+	)
+	(wire
+		(pts
+			(xy 53.34 152.4) (xy 45.72 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "682ad1f5-798f-426e-9b62-78bb30d2a000")
+	)
+	(wire
+		(pts
+			(xy 77.47 187.96) (xy 78.74 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "685258f4-68bf-4359-8b7e-ae1e9673b2da")
+	)
+	(wire
+		(pts
+			(xy 104.14 119.38) (xy 96.52 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a29bbef-709c-4011-b944-c9b86b1ec6c1")
+	)
+	(wire
+		(pts
+			(xy 104.14 185.42) (xy 96.52 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b57a7c1-429a-4f8f-8f26-57706b0ef9b7")
+	)
+	(wire
+		(pts
+			(xy 97.79 138.43) (xy 104.14 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c9bd5eb-9c69-49ff-971a-93f29ab058c5")
+	)
+	(wire
+		(pts
+			(xy 77.47 140.97) (xy 77.47 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d399ec8-1655-4031-b653-b898d7da2664")
+	)
+	(wire
+		(pts
+			(xy 53.34 185.42) (xy 45.72 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7077ddde-8c2b-4cca-94ef-dba5b0e211aa")
+	)
+	(wire
+		(pts
+			(xy 53.34 36.83) (xy 50.8 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "709980dd-1697-4c6c-b9dc-fa5c6623ce39")
+	)
+	(wire
+		(pts
+			(xy 71.12 86.36) (xy 71.12 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7223579e-4321-48d4-957e-cfb5aa5c9b60")
+	)
+	(wire
+		(pts
+			(xy 104.14 124.46) (xy 97.79 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73312e3e-d1e3-4b79-8e53-4cd88b4b3f8d")
+	)
+	(wire
+		(pts
+			(xy 53.34 119.38) (xy 45.72 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73581f06-29aa-4fb6-b812-05c96b94b6b4")
+	)
+	(wire
+		(pts
+			(xy 45.72 133.35) (xy 53.34 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "748238c9-bcbe-4a5c-bb9b-304216b86630")
+	)
+	(wire
+		(pts
+			(xy 50.8 149.86) (xy 53.34 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "751923ba-4f30-4af2-aaf6-a7be69c69bde")
+	)
+	(wire
+		(pts
+			(xy 102.87 74.93) (xy 102.87 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "752015f4-c922-4c55-bc20-5d2a44f25998")
+	)
+	(wire
+		(pts
+			(xy 97.79 91.44) (xy 97.79 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "754ec2f2-7c25-4c97-ae69-859bba2ad783")
+	)
+	(wire
+		(pts
+			(xy 21.59 204.47) (xy 27.94 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76dd7e28-f8d0-4a14-a68b-763dd49d40e8")
+	)
+	(wire
+		(pts
+			(xy 104.14 69.85) (xy 101.6 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "785a32fb-afe6-401a-a0ff-21246760ac93")
+	)
+	(wire
+		(pts
+			(xy 27.94 207.01) (xy 21.59 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78f2bc34-a639-42f6-a008-4db6ba31951a")
+	)
+	(wire
+		(pts
+			(xy 50.8 135.89) (xy 50.8 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79558ea2-92b3-4262-8cc4-256fc279a9a7")
+	)
+	(wire
+		(pts
+			(xy 50.8 168.91) (xy 50.8 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7abd8788-370a-4c6d-9f31-57b8f91e057a")
+	)
+	(wire
+		(pts
+			(xy 52.07 154.94) (xy 53.34 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d91004e-c3b9-401b-b13c-5a07d6f584e4")
+	)
+	(wire
+		(pts
+			(xy 53.34 86.36) (xy 45.72 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ded3971-cf24-4472-9cbf-cefaf21d7ac8")
+	)
+	(wire
+		(pts
+			(xy 43.18 212.09) (xy 43.18 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7eb81326-3251-4477-9c38-f9b19625b616")
+	)
+	(wire
+		(pts
+			(xy 102.87 107.95) (xy 102.87 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7feaec0a-eb08-4c3e-a88a-db25ecd8b16d")
+	)
+	(wire
+		(pts
+			(xy 20.32 67.31) (xy 27.94 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8017f875-e657-4245-8dc7-e812041c6079")
+	)
+	(wire
+		(pts
+			(xy 104.14 173.99) (xy 102.87 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "801dad1a-532b-40f8-801f-6726bae4d704")
+	)
+	(wire
+		(pts
+			(xy 21.59 39.37) (xy 27.94 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "832bc768-1560-4aaa-8ebb-8a018a156fd7")
+	)
+	(wire
+		(pts
+			(xy 76.2 83.82) (xy 78.74 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84a43f93-80dc-4ba0-8e41-233ddcc3c803")
+	)
+	(wire
+		(pts
+			(xy 27.94 91.44) (xy 21.59 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85b6ef6e-3eba-4245-8d8b-ec94c8cb3b07")
+	)
+	(wire
+		(pts
+			(xy 26.67 88.9) (xy 27.94 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86488c61-fb85-41f7-8f5a-b885b7cb4a61")
+	)
+	(wire
+		(pts
+			(xy 53.34 207.01) (xy 52.07 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "869c0b38-4dc0-4c6d-b31c-b9b183d93d03")
+	)
+	(wire
+		(pts
+			(xy 26.67 41.91) (xy 26.67 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87ee2422-83e1-4cac-8b5b-e03f21905635")
+	)
+	(wire
+		(pts
+			(xy 101.6 83.82) (xy 104.14 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "883670dd-8218-4acf-9aa2-d19e258b3e77")
+	)
+	(wire
+		(pts
+			(xy 21.59 190.5) (xy 21.59 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "897265af-f0e1-49cc-8ea3-016d421e2d38")
+	)
+	(wire
+		(pts
+			(xy 25.4 135.89) (xy 25.4 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89ba6cfb-a46b-4e57-8e1e-0e9fd16df625")
+	)
+	(wire
+		(pts
+			(xy 101.6 50.8) (xy 104.14 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d0e1382-0f36-4039-bc74-15b8d9acc3c7")
+	)
+	(wire
+		(pts
+			(xy 77.47 121.92) (xy 78.74 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1d23ac-8bb7-46bd-98f5-0ceb9b9b1aa7")
+	)
+	(wire
+		(pts
+			(xy 50.8 182.88) (xy 53.34 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1f58c9-303b-4f2b-8dce-e54e1cff25ae")
+	)
+	(wire
+		(pts
+			(xy 71.12 133.35) (xy 78.74 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f9ed16e-4110-40be-b23f-310d0a6c7cd8")
+	)
+	(wire
+		(pts
+			(xy 27.94 69.85) (xy 25.4 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fcf6c80-5c8b-42b5-93d1-3babf2a0de44")
+	)
+	(wire
+		(pts
+			(xy 27.94 86.36) (xy 20.32 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "910ea721-1f38-4224-8186-d4629e85d80d")
+	)
+	(wire
+		(pts
+			(xy 53.34 223.52) (xy 46.99 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "911d8f36-5059-40d5-8406-bffc0c2690db")
+	)
+	(wire
+		(pts
+			(xy 104.14 41.91) (xy 102.87 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "917dfe01-96c4-40c4-a680-1e2c9fd9a149")
+	)
+	(wire
+		(pts
+			(xy 72.39 124.46) (xy 72.39 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92842963-128d-4a93-81c7-bb91514c12cb")
+	)
+	(wire
+		(pts
+			(xy 53.34 74.93) (xy 52.07 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9508848e-1ac4-4518-9731-e9d538d4c63c")
+	)
+	(wire
+		(pts
+			(xy 26.67 55.88) (xy 27.94 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95a7dfa7-0336-4d99-9a78-eaea3b79a5bd")
+	)
+	(wire
+		(pts
+			(xy 76.2 36.83) (xy 76.2 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95f3a778-a7d5-4cfd-98b6-f3191e262476")
+	)
+	(wire
+		(pts
+			(xy 96.52 53.34) (xy 96.52 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "965d7f91-8cef-4ac1-afa8-6e217c4a4da7")
+	)
+	(wire
+		(pts
+			(xy 45.72 67.31) (xy 53.34 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "96de3b8f-f406-4200-9f2c-57ed3f76d429")
+	)
+	(wire
+		(pts
+			(xy 45.72 119.38) (xy 45.72 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9970f0c1-7a18-434f-a084-259625aaea2e")
+	)
+	(wire
+		(pts
+			(xy 104.14 102.87) (xy 101.6 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d47fe0-e6bb-4da5-9179-8f687468312c")
+	)
+	(wire
+		(pts
+			(xy 78.74 36.83) (xy 76.2 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ac1abf2-26f3-49eb-ad48-2513a5614d8e")
+	)
+	(wire
+		(pts
+			(xy 26.67 187.96) (xy 27.94 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ae20dca-3da6-4421-8b7e-ab19309ab8cb")
+	)
+	(wire
+		(pts
+			(xy 77.47 173.99) (xy 77.47 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b2e42aa-51f7-40dd-bc43-e6a90e42bcff")
+	)
+	(wire
+		(pts
+			(xy 96.52 67.31) (xy 104.14 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b33f32c-302e-4b55-99ad-ccfcd1983f26")
+	)
+	(wire
+		(pts
+			(xy 52.07 41.91) (xy 52.07 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c867e0b-6d76-4a5e-b204-b28c0d5a424d")
+	)
+	(wire
+		(pts
+			(xy 26.67 154.94) (xy 27.94 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc4300c-7bc1-4a80-83d4-e47009372633")
+	)
+	(wire
+		(pts
+			(xy 77.47 207.01) (xy 77.47 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e41b5f4-a210-45e6-a29c-303d2b7a97c1")
+	)
+	(wire
+		(pts
+			(xy 77.47 154.94) (xy 78.74 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f0b4fec-9879-4c63-867f-da1bea7de99c")
+	)
+	(wire
+		(pts
+			(xy 72.39 190.5) (xy 72.39 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a03c5461-1cad-4668-b1b2-0f0cf1960648")
+	)
+	(wire
+		(pts
+			(xy 26.67 140.97) (xy 26.67 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1a6f2f2-6c2b-4be4-84aa-a0971eb79a53")
+	)
+	(wire
+		(pts
+			(xy 101.6 168.91) (xy 101.6 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a24a45f9-6fb1-4e3c-a535-7f792b4d6f20")
+	)
+	(wire
+		(pts
+			(xy 78.74 86.36) (xy 71.12 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a340c846-3f44-4581-94e6-bf41bfd67c6b")
+	)
+	(wire
+		(pts
+			(xy 96.52 185.42) (xy 96.52 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4ae9b55-9e8c-4857-89b6-c514f65c2c2f")
+	)
+	(wire
+		(pts
+			(xy 104.14 207.01) (xy 102.87 207.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5221c6c-e998-4ee6-bf80-3cb6b1955287")
+	)
+	(wire
+		(pts
+			(xy 78.74 135.89) (xy 76.2 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a57554a4-2c8a-42ac-8e73-a080d429b8c1")
+	)
+	(wire
+		(pts
+			(xy 78.74 201.93) (xy 76.2 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5db0e5e-2634-474c-9ca0-b189846ec59f")
+	)
+	(wire
+		(pts
+			(xy 25.4 182.88) (xy 27.94 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5ddd30d-6c99-4c8c-b29a-f7d1c6178739")
+	)
+	(wire
+		(pts
+			(xy 26.67 173.99) (xy 26.67 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7e2188d-c12f-47a7-95b9-6872f7a6fa6c")
+	)
+	(wire
+		(pts
+			(xy 95.25 229.87) (xy 95.25 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a87203b1-2df0-46db-b3a6-f11ec1b9c618")
+	)
+	(wire
+		(pts
+			(xy 76.2 69.85) (xy 76.2 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a90b93b4-753f-4bd5-a76d-f7915dbf5a2e")
+	)
+	(wire
+		(pts
+			(xy 20.32 166.37) (xy 27.94 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa403647-9b89-4565-bf1a-b5ab2a6c7c06")
+	)
+	(wire
+		(pts
+			(xy 27.94 168.91) (xy 25.4 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab78bc04-c4c2-4589-bc60-69acdc071281")
+	)
+	(wire
+		(pts
+			(xy 27.94 74.93) (xy 26.67 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abbbfb90-9323-4890-a319-997295faf814")
+	)
+	(wire
+		(pts
+			(xy 97.79 124.46) (xy 97.79 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac1ed3c4-aacd-43bd-b785-c20c8fa34fde")
+	)
+	(wire
+		(pts
+			(xy 96.52 133.35) (xy 104.14 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acfabdd6-5608-4c8c-9657-1f5bb8d8aafd")
+	)
+	(wire
+		(pts
+			(xy 20.32 86.36) (xy 20.32 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad0a0bad-c95b-4d53-a5d8-06bac7f23592")
+	)
+	(wire
+		(pts
+			(xy 101.6 69.85) (xy 101.6 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad1dbbdf-4034-4898-97c9-dc18723e0d3d")
+	)
+	(wire
+		(pts
+			(xy 69.85 39.37) (xy 78.74 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad35156f-1105-4768-a164-c054c5e2c6dd")
+	)
+	(wire
+		(pts
+			(xy 27.94 152.4) (xy 20.32 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aee5cbf0-e0b9-43b9-ad37-de5d32ddd2b9")
+	)
+	(wire
+		(pts
+			(xy 46.99 105.41) (xy 53.34 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0e98514-9573-4147-bf97-cb3640674201")
+	)
+	(wire
+		(pts
+			(xy 27.94 135.89) (xy 25.4 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b150f9f2-1b24-4d35-9b81-f1f5d7b4b563")
+	)
+	(wire
+		(pts
+			(xy 97.79 190.5) (xy 97.79 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b18bb4f0-f2bb-42cf-9844-04af049d5d60")
+	)
+	(wire
+		(pts
+			(xy 21.59 72.39) (xy 27.94 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b5f885-f3e7-4287-9934-b9b45e1127b6")
+	)
+	(wire
+		(pts
+			(xy 104.14 190.5) (xy 97.79 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b31a4f38-4cf3-4e90-97b3-3787a7adccd1")
+	)
+	(wire
+		(pts
+			(xy 20.32 199.39) (xy 27.94 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b32336d2-4a92-4393-8f41-b02cba4f9336")
+	)
+	(wire
+		(pts
+			(xy 76.2 168.91) (xy 76.2 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3d5b338-7b0e-4bec-9f2d-ce807e4748e4")
+	)
+	(wire
+		(pts
+			(xy 25.4 83.82) (xy 27.94 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4504dc0-18e2-4c6d-9efe-8112c60d9cc0")
+	)
+	(wire
+		(pts
+			(xy 78.74 102.87) (xy 76.2 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4fbd604-10ae-4c1f-b507-f3bb3706374e")
+	)
+	(wire
+		(pts
+			(xy 53.34 41.91) (xy 52.07 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5069580-a788-4932-aeea-7919fbd86f5e")
+	)
+	(wire
+		(pts
+			(xy 78.74 218.44) (xy 71.12 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6dd661a-bb67-473b-9aab-bd87d614aa9c")
+	)
+	(wire
+		(pts
+			(xy 101.6 36.83) (xy 101.6 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b929760c-f777-4a7f-bc35-e1ed99f1ce90")
+	)
+	(wire
+		(pts
+			(xy 68.58 34.29) (xy 78.74 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b98b6ce1-31a4-4265-86e5-68347b2951d0")
+	)
+	(wire
+		(pts
+			(xy 78.74 107.95) (xy 77.47 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba67161a-d012-4b65-afe9-312127d9a211")
+	)
+	(wire
+		(pts
+			(xy 21.59 207.01) (xy 21.59 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc1e422c-f92a-4af2-b2ee-4ea9f2b5bfee")
+	)
+	(wire
+		(pts
+			(xy 71.12 67.31) (xy 78.74 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be0abfa7-8763-4d19-9e22-bfa9786810de")
+	)
+	(wire
+		(pts
+			(xy 53.34 107.95) (xy 52.07 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be67cb66-1c63-4caa-9a02-41ed3e2e4373")
+	)
+	(wire
+		(pts
+			(xy 50.8 69.85) (xy 50.8 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "beda710a-12d1-410a-a9b9-dae91bea8288")
+	)
+	(wire
+		(pts
+			(xy 21.59 138.43) (xy 27.94 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "befe0701-9b84-4914-9472-2c1e07e871ec")
+	)
+	(wire
+		(pts
+			(xy 20.32 53.34) (xy 20.32 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c03c4282-979d-437c-88b8-9bc3eabc5f33")
+	)
+	(wire
+		(pts
+			(xy 78.74 91.44) (xy 72.39 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0bb1fa7-de68-4661-b501-0d8c5a3cc01c")
+	)
+	(wire
+		(pts
+			(xy 27.94 102.87) (xy 25.4 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0d39ef2-956a-41e3-b2c4-c3b16a1d1a45")
+	)
+	(wire
+		(pts
+			(xy 45.72 166.37) (xy 53.34 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1053a9e-e44b-43b8-829e-fb2c2546330e")
+	)
+	(wire
+		(pts
+			(xy 97.79 58.42) (xy 97.79 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c231fec3-508f-4328-b08e-b158eeaeeb72")
+	)
+	(wire
+		(pts
+			(xy 104.14 107.95) (xy 102.87 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2d2553a-4b2f-4e00-a236-726ea70e552a")
+	)
+	(wire
+		(pts
+			(xy 102.87 173.99) (xy 102.87 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2eabedf-39bf-4702-a0f2-126c28cab464")
+	)
+	(wire
+		(pts
+			(xy 53.34 218.44) (xy 45.72 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c374539a-39d8-4d58-b4f8-c8df6f147a92")
+	)
+	(wire
+		(pts
+			(xy 97.79 105.41) (xy 104.14 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c56eda2c-ce78-4946-88b3-e0778366f343")
+	)
+	(wire
+		(pts
+			(xy 20.32 133.35) (xy 27.94 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5c42561-65bc-484a-9045-9461c8eb056a")
+	)
+	(wire
+		(pts
+			(xy 45.72 53.34) (xy 45.72 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c62edbca-f0bc-4929-a119-6c1a33c4b98d")
+	)
+	(wire
+		(pts
+			(xy 20.32 22.86) (xy 20.32 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c64ffcfe-6212-44c8-a7c5-a87b03437fae")
+	)
+	(wire
+		(pts
+			(xy 53.34 140.97) (xy 52.07 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c72fb39a-c010-451f-9cad-ef60932249d7")
+	)
+	(wire
+		(pts
+			(xy 27.94 107.95) (xy 26.67 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c81d7fff-93a8-4009-a12d-2f3f8d78002d")
+	)
+	(wire
+		(pts
+			(xy 52.07 173.99) (xy 52.07 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8b6bdd5-21da-4575-b1cc-5059e71a4453")
+	)
+	(wire
+		(pts
+			(xy 52.07 107.95) (xy 52.07 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c92759a6-eabe-480f-8163-f9cccf0c4711")
+	)
+	(wire
+		(pts
+			(xy 96.52 86.36) (xy 96.52 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca7a2a14-241f-48e8-af97-3c4e04d2c9ad")
+	)
+	(wire
+		(pts
+			(xy 45.72 218.44) (xy 45.72 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb0f78a1-1110-4d64-8caa-d801fcf89414")
+	)
+	(wire
+		(pts
+			(xy 104.14 58.42) (xy 97.79 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbedefd8-1cd6-4b0b-b2f8-d2adc9f56791")
+	)
+	(wire
+		(pts
+			(xy 104.14 140.97) (xy 102.87 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc64c47a-7da7-4195-881b-d0db293a4901")
+	)
+	(wire
+		(pts
+			(xy 53.34 69.85) (xy 50.8 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cce62b5f-a4b6-44ba-9ed6-ccb9415d06de")
+	)
+	(wire
+		(pts
+			(xy 93.98 228.6) (xy 93.98 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd65d537-ddea-4001-a6c7-3d0e4f2ee79b")
+	)
+	(wire
+		(pts
+			(xy 72.39 105.41) (xy 78.74 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd91e330-57eb-4394-9fc6-9c864abc0c91")
+	)
+	(wire
+		(pts
+			(xy 102.87 154.94) (xy 104.14 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ceaca0ad-855e-436d-8cb6-474a6cb5ad06")
+	)
+	(wire
+		(pts
+			(xy 71.12 218.44) (xy 71.12 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf80f888-4486-4271-8d33-77b019dab9f2")
+	)
+	(wire
+		(pts
+			(xy 78.74 58.42) (xy 72.39 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d42f8873-bce3-4aaf-9689-7afed5823488")
+	)
+	(wire
+		(pts
+			(xy 76.2 50.8) (xy 78.74 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d547d0e6-ba90-449b-8d8a-0f4952271d13")
+	)
+	(wire
+		(pts
+			(xy 21.59 171.45) (xy 27.94 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d715ed42-857e-49de-8c93-1757cdaeb887")
+	)
+	(wire
+		(pts
+			(xy 71.12 228.6) (xy 93.98 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9850590-7f57-4dd7-805a-beedbcbbfdf3")
+	)
+	(wire
+		(pts
+			(xy 102.87 220.98) (xy 104.14 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd86b20a-5f2e-4d54-8a70-da28ad2344a2")
+	)
+	(wire
+		(pts
+			(xy 20.32 119.38) (xy 20.32 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddb1cc8a-c3ec-4ccc-b81a-18927d7fb4f1")
+	)
+	(wire
+		(pts
+			(xy 25.4 116.84) (xy 27.94 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddcceb4e-f38f-4ce6-adac-5ee5b9e052ae")
+	)
+	(wire
+		(pts
+			(xy 52.07 220.98) (xy 53.34 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dddb883e-b231-4a75-8ddb-5eb4117ae1d7")
+	)
+	(wire
+		(pts
+			(xy 25.4 50.8) (xy 27.94 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de16f42a-975a-4c05-8eb2-03f3a20c809a")
+	)
+	(wire
+		(pts
+			(xy 76.2 215.9) (xy 78.74 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de5ddb34-1459-4830-b5b8-dbc5f2cae4cd")
+	)
+	(wire
+		(pts
+			(xy 53.34 124.46) (xy 46.99 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ded56551-9259-46dc-b6ba-651ab8faffaa")
+	)
+	(wire
+		(pts
+			(xy 76.2 149.86) (xy 78.74 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df4fac87-2e33-47f4-b6e6-6eb87528d7da")
+	)
+	(wire
+		(pts
+			(xy 20.32 212.09) (xy 43.18 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e01ac2a6-19d7-4332-9ed8-d6a0d4fbc8f1")
+	)
+	(wire
+		(pts
+			(xy 45.72 152.4) (xy 45.72 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e05e8790-f2dc-4f71-b46e-d1e118ccabd2")
+	)
+	(wire
+		(pts
+			(xy 101.6 149.86) (xy 104.14 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e23201ad-a567-4e92-9cfa-fc865bc686e3")
+	)
+	(wire
+		(pts
+			(xy 102.87 121.92) (xy 104.14 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2713fa1-f58f-417f-a209-9bee5fb95926")
+	)
+	(wire
+		(pts
+			(xy 20.32 185.42) (xy 20.32 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2b1af0a-a16f-46bd-8d6c-66332d1a96c1")
+	)
+	(wire
+		(pts
+			(xy 104.14 135.89) (xy 101.6 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3c918ea-82af-4ceb-95ea-af2904f791ee")
+	)
+	(wire
+		(pts
+			(xy 27.94 124.46) (xy 21.59 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4bc88a2-c4df-40aa-bb77-bef671d3b17b")
+	)
+	(wire
+		(pts
+			(xy 104.14 168.91) (xy 101.6 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f64531-d33e-42c4-bbd6-431e02572218")
+	)
+	(wire
+		(pts
+			(xy 78.74 190.5) (xy 72.39 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e64ccb4e-eea9-4546-a78c-c0df4603b812")
+	)
+	(wire
+		(pts
+			(xy 71.12 199.39) (xy 78.74 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e72227ea-6fca-449b-a4ba-843c81fa2c46")
+	)
+	(wire
+		(pts
+			(xy 77.47 88.9) (xy 78.74 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8b4a4a9-8f4d-46e3-8989-9910b9801cfa")
+	)
+	(wire
+		(pts
+			(xy 50.8 102.87) (xy 50.8 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99457f1-af59-4901-a745-83a4c59e90f8")
+	)
+	(wire
+		(pts
+			(xy 25.4 69.85) (xy 25.4 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea3061bd-a45f-4d2d-af49-ee5625a2dda8")
+	)
+	(wire
+		(pts
+			(xy 27.94 58.42) (xy 21.59 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb2c06b9-3a06-46ba-8927-fce87efd35e8")
+	)
+	(wire
+		(pts
+			(xy 52.07 88.9) (xy 53.34 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebb7259a-19ef-4a89-a7df-36f388890f32")
+	)
+	(wire
+		(pts
+			(xy 45.72 100.33) (xy 53.34 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec0dc710-e904-41e8-a867-12c3b1d78a95")
+	)
+	(wire
+		(pts
+			(xy 72.39 223.52) (xy 72.39 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec52b702-feae-4cd5-af6f-5a18f9dedca6")
+	)
+	(wire
+		(pts
+			(xy 102.87 88.9) (xy 104.14 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed72e224-0931-4872-8bf5-2742fd3cc232")
+	)
+	(wire
+		(pts
+			(xy 27.94 36.83) (xy 25.4 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda19391-c2a8-4f5b-aa58-ef2271c01dda")
+	)
+	(wire
+		(pts
+			(xy 78.74 119.38) (xy 71.12 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edc99f55-fb16-44c6-b104-85809701ca4b")
+	)
+	(wire
+		(pts
+			(xy 26.67 121.92) (xy 27.94 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edcbbed6-c6dd-4c42-8af9-8b1423c1a250")
+	)
+	(wire
+		(pts
+			(xy 27.94 185.42) (xy 20.32 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef57dc83-92a0-4dfe-8777-3c565178a319")
+	)
+	(wire
+		(pts
+			(xy 25.4 168.91) (xy 25.4 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efd73429-a116-4cf9-ab80-c33ce6b7aabc")
+	)
+	(wire
+		(pts
+			(xy 72.39 171.45) (xy 78.74 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f021291f-f1a7-4933-80b7-54005562613c")
+	)
+	(wire
+		(pts
+			(xy 27.94 53.34) (xy 20.32 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0271135-6055-4888-bd0d-1819e00d08b8")
+	)
+	(wire
+		(pts
+			(xy 26.67 74.93) (xy 26.67 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f09d6105-8f1d-4e42-b687-5dd0c9c152f1")
+	)
+	(wire
+		(pts
+			(xy 17.78 20.32) (xy 27.94 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f185daef-9599-4b27-9b9f-f7a8d08ab5e3")
+	)
+	(wire
+		(pts
+			(xy 104.14 91.44) (xy 97.79 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f34b2bae-5376-4196-aaf0-391d2ae29ae6")
+	)
+	(wire
+		(pts
+			(xy 101.6 215.9) (xy 104.14 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f480a507-2180-42b1-ad4f-e61c45e9704c")
+	)
+	(wire
+		(pts
+			(xy 52.07 121.92) (xy 53.34 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b36c6d-348f-4194-8562-45bf87f9f9a6")
+	)
+	(wire
+		(pts
+			(xy 97.79 72.39) (xy 104.14 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6b40415-ca10-428c-9a3b-8402f73603ea")
+	)
+	(wire
+		(pts
+			(xy 52.07 140.97) (xy 52.07 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6ccad3e-ea7e-457e-aedb-4e863688886f")
+	)
+	(wire
+		(pts
+			(xy 46.99 124.46) (xy 46.99 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f76c9a4a-83b2-4e22-9028-d35da8c5f29f")
+	)
+	(wire
+		(pts
+			(xy 72.39 91.44) (xy 72.39 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7ed742f-fbb5-4051-bd10-0c404154b365")
+	)
+	(wire
+		(pts
+			(xy 72.39 229.87) (xy 95.25 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9854486-3cae-4477-84fb-b0f8a19f6882")
+	)
+	(wire
+		(pts
+			(xy 27.94 173.99) (xy 26.67 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa77bd17-9e9d-4b36-bd2b-a51678956d3f")
+	)
+	(wire
+		(pts
+			(xy 50.8 201.93) (xy 50.8 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fba7d8e9-c7f3-4c50-8814-326263826f08")
+	)
+	(wire
+		(pts
+			(xy 104.14 36.83) (xy 101.6 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1322f2-142e-4291-8d13-dbd8660be2e8")
+	)
+	(wire
+		(pts
+			(xy 78.74 53.34) (xy 71.12 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce3a41f-c996-49fd-b339-cf751ba1b1e6")
+	)
+	(wire
+		(pts
+			(xy 78.74 124.46) (xy 72.39 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe27cb02-cf10-4cc7-b778-2669d068fc1a")
+	)
+	(wire
+		(pts
+			(xy 97.79 204.47) (xy 104.14 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fed6d8cf-d5d2-462c-bf98-72f3700dbf88")
+	)
+	(wire
+		(pts
+			(xy 46.99 91.44) (xy 46.99 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff513325-4ae8-4192-b2c2-84f34c4c10a4")
+	)
+	(wire
+		(pts
+			(xy 71.12 185.42) (xy 71.12 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff7dfdcc-d6de-4ae8-b1d4-b91dc5364dd5")
+	)
+	(wire
+		(pts
+			(xy 78.74 185.42) (xy 71.12 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ffbce47a-81fe-4777-8e8a-9201944230d8")
+	)
+	(wire
+		(pts
+			(xy 21.59 124.46) (xy 21.59 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fff0a80a-e3b7-4ca5-bb13-211802a8f0b4")
+	)
+	(hierarchical_label "DI_0"
+		(shape input)
+		(at 17.78 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a25609ec-7116-4f7a-8e08-b735e0bedf60")
+	)
+	(sheet
+		(at 27.94 115.57)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "006c32ac-1a7c-4918-9a39-8547719451c4")
+		(property "Sheetname" "neopixel6"
+			(at 16.764 114.046 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 116.84 180)
+			(uuid "33763c55-36ad-4881-86bd-25743ca465ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 119.38 180)
+			(uuid "3fe81b0f-76bb-420d-8ce0-fd48c60cc2c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 121.92 180)
+			(uuid "f9d5037e-ee68-461a-a245-2e21289b5ed1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 124.46 180)
+			(uuid "fa31197f-f171-4692-8365-a7926f8d4d3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 99.06)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0199ed0c-6b81-4278-a2cc-7c30b9a5ddd5")
+		(property "Sheetname" "neopixel28"
+			(at 67.564 97.536 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 100.33 180)
+			(uuid "cb578c3d-fcf4-415c-88e6-ffe3827e9fb0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 102.87 180)
+			(uuid "cd38066d-5b22-4da1-8741-e816259fbd78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 105.41 180)
+			(uuid "0274259e-b326-40c7-bc4b-ec0692aa3146")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 107.95 180)
+			(uuid "e017cd2e-86cb-4dab-8286-87f8ba85fe53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "31")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 214.63)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "02e52773-9c85-4b3c-83ff-dcbd4cc30557")
+		(property "Sheetname" "neopixel47"
+			(at 92.964 213.106 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 225.552 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 215.9 180)
+			(uuid "c3bc0661-0f37-4a01-8d31-3728c7320448")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 218.44 180)
+			(uuid "ffa4ef8a-8d55-4c11-911f-e0a9b8aebd29")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 220.98 180)
+			(uuid "bf977906-a258-4b8b-a448-7bce304fc86c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 223.52 180)
+			(uuid "da173b34-2b30-46b4-99fd-d4a410e1d344")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "50")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 49.53)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "03b6ab45-3fac-4a7c-8301-daa093aebf0b")
+		(property "Sheetname" "neopixel25"
+			(at 67.564 48.006 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 50.8 180)
+			(uuid "b50749ba-81ad-4354-bbf0-4d2c7a35aa56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 53.34 180)
+			(uuid "9b1ab611-b882-46a4-aeed-884cdec949c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 55.88 180)
+			(uuid "a0a058a7-0e7b-4d53-8611-fd6d739c907a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 58.42 180)
+			(uuid "682c71ba-aac9-4f18-9b17-8e5d350b8fe9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "28")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 115.57)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0ab4f07e-19b0-4ab7-ae98-5d7c4e7ed080")
+		(property "Sheetname" "neopixel17"
+			(at 42.164 114.046 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 116.84 180)
+			(uuid "46907622-a10c-4b1e-98cc-4685037f0deb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 119.38 180)
+			(uuid "07906fc9-1965-4b39-b5a6-68e536fdcdcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 121.92 180)
+			(uuid "70e3820b-a556-4a72-8037-f8e79d8e30cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 124.46 180)
+			(uuid "7e88178d-23a6-4e87-9d4e-9b900f95eeaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "20")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 198.12)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0caa242c-be57-4054-9361-ca39c259ccca")
+		(property "Sheetname" "neopixel46"
+			(at 92.964 196.596 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 209.042 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 199.39 180)
+			(uuid "9c25e0c9-afee-42de-a986-0e399b89781d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 201.93 180)
+			(uuid "2dba1445-317c-4a24-adbf-aad8afaf6d75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 204.47 180)
+			(uuid "18425e36-5641-4145-8c48-82e5547cd4aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 207.01 180)
+			(uuid "d0287dfb-5a55-4b4d-b81a-518219021554")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "49")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 165.1)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e5590e8-7418-4804-98ad-ba3098750840")
+		(property "Sheetname" "neopixel44"
+			(at 92.964 163.576 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 166.37 180)
+			(uuid "ace6f16d-809e-4a91-a17f-271d58b8121f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 168.91 180)
+			(uuid "d01ab5c2-d975-41be-9d92-9be5f70f7586")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 171.45 180)
+			(uuid "88b298ee-554f-4099-8e0c-32ad30808ea4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 173.99 180)
+			(uuid "8935f431-4ab5-4205-897a-c152b6dcc875")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "47")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 132.08)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0e9616fb-6982-4477-8459-3998b51a4e0c")
+		(property "Sheetname" "neopixel18"
+			(at 42.164 130.556 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 143.002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 133.35 180)
+			(uuid "68255ab2-2eed-4e3d-8549-1614191c528c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 135.89 180)
+			(uuid "804ae4c4-2b59-4176-beaa-01ae108771b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 138.43 180)
+			(uuid "ecb4f5b7-8451-4185-96da-aab382fb5dda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 140.97 180)
+			(uuid "f5a62e5a-6a5f-409f-8862-7f4ba023a82c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "21")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 148.59)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "11daca5d-75a0-41b1-b00a-c793cc47b4d3")
+		(property "Sheetname" "neopixel19"
+			(at 42.164 147.066 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 159.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 149.86 180)
+			(uuid "b3a7fa47-87ff-4021-83e6-6dc0749caef6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 152.4 180)
+			(uuid "42db5d6a-f33e-4cc4-97ac-5c6c3ae4dcc3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 154.94 180)
+			(uuid "d8bf3fde-3ce8-4bb8-bea3-d6afced97944")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 157.48 180)
+			(uuid "93aba1ef-4d6b-41d4-a5bb-2d067a789753")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "22")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 198.12)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "29276cfc-3fbd-4dbc-8ae0-4e7951e8714c")
+		(property "Sheetname" "neopixel22"
+			(at 42.164 196.596 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 209.042 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 199.39 180)
+			(uuid "decda075-5297-48b2-ac76-5e214125ef1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 201.93 180)
+			(uuid "0656a5a8-345d-477c-acf5-a109cc8a6aa9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 204.47 180)
+			(uuid "524f0441-6e92-45e8-82bb-27581f90767f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 207.01 180)
+			(uuid "b16361d1-7b6b-4788-96e5-c24e62253ea4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "25")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 148.59)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "301a2af6-6807-4ad7-9dfc-c48e17412fc9")
+		(property "Sheetname" "neopixel43"
+			(at 92.964 147.066 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 159.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 149.86 180)
+			(uuid "02bbf27c-25a5-484a-b46e-d3174afa1c46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 152.4 180)
+			(uuid "bffc8ce7-ec5a-4c9f-b15e-d56d5bdb1428")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 154.94 180)
+			(uuid "907d5506-c15d-4188-aa35-6abbbe4e8ddc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 157.48 180)
+			(uuid "eabac486-fc91-46db-984a-2ecaacd02077")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "46")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 82.55)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33a2fadc-3b33-420f-8586-f34bdb06ddeb")
+		(property "Sheetname" "neopixel27"
+			(at 67.564 81.026 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 93.472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 83.82 180)
+			(uuid "80eddc56-270c-49b5-9bbd-e76489f258c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 86.36 180)
+			(uuid "ec1fafae-b672-45c3-a51f-791ef3b9fa56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 88.9 180)
+			(uuid "c475a16d-ba4a-4676-9085-c9a694d55772")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 91.44 180)
+			(uuid "6f1b6229-b187-4879-aacd-425963d69c97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "30")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 66.04)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3a05d2a6-534a-4d4b-a075-3731ba158854")
+		(property "Sheetname" "neopixel3"
+			(at 16.764 64.516 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 76.962 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 67.31 180)
+			(uuid "730e4fa8-025f-4f71-a9bd-34697b12c430")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 69.85 180)
+			(uuid "2b2f57a4-e38e-4fbc-9a2e-a378fb610d49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 72.39 180)
+			(uuid "1d5cdf6e-f1ad-4634-acd5-279b6d49598a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 74.93 180)
+			(uuid "742401ff-05bc-4448-bacf-ec2a4472d6ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 181.61)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3d7ae88d-c71e-44f4-81ce-6e699ec14c1f")
+		(property "Sheetname" "neopixel10"
+			(at 16.764 180.086 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 192.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 182.88 180)
+			(uuid "bfa16f05-f109-4ee3-a24e-3e0d31d73290")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 185.42 180)
+			(uuid "fd31e2d3-5594-4a62-9a1f-76322160b623")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 187.96 180)
+			(uuid "7b75dd7a-0290-4e8f-a695-986b3ddba960")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 190.5 180)
+			(uuid "767c4e94-366d-491f-8d4c-27c32e515279")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 33.02)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3ebfccab-99f1-4345-bf06-1ecebb807f6a")
+		(property "Sheetname" "neopixel36"
+			(at 92.964 31.496 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 34.29 180)
+			(uuid "db3f68cd-aa35-479e-8a93-0d954b955695")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 36.83 180)
+			(uuid "65a3222b-21e9-407f-ad0f-70b2d383af57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 39.37 180)
+			(uuid "14a6677c-b290-4176-8e20-979c29805836")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 41.91 180)
+			(uuid "5a90b1ac-e896-4f72-bb57-3b22476bf7c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "39")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 49.53)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4030977a-d5b7-4925-9c37-1b8824362560")
+		(property "Sheetname" "neopixel2"
+			(at 16.764 48.006 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 50.8 180)
+			(uuid "1b6bcf0e-8bf1-421c-aee1-41cb9b97066d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 53.34 180)
+			(uuid "c846c90c-b05b-47df-92f7-c9af52d9dbb5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 55.88 180)
+			(uuid "95960bd5-72c4-481f-ae58-f916a3d54bd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 58.42 180)
+			(uuid "5695e542-7fcb-4217-a480-b74a20744bb7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 181.61)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4a2675cf-ab0e-4235-aa71-effd318df6ae")
+		(property "Sheetname" "neopixel33"
+			(at 67.564 180.086 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 192.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 182.88 180)
+			(uuid "1fbd9f06-5c0c-4e94-995e-6efbb0f986dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 185.42 180)
+			(uuid "afc1c946-31e6-4b6b-97dc-df94e7f048c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 187.96 180)
+			(uuid "d0f10a76-9a9e-4c2d-bbcc-d0f58f566ffb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 190.5 180)
+			(uuid "7e7e105e-4ba4-479d-92c5-e2629346a568")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "36")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 181.61)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56f63eed-f03e-445b-af3b-36494f264832")
+		(property "Sheetname" "neopixel21"
+			(at 42.164 180.086 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 192.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 182.88 180)
+			(uuid "de43d674-f9db-4c73-bd10-31dedfbae56e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 185.42 180)
+			(uuid "a8d7c1e4-fa51-4351-9968-2cb090bc8063")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 187.96 180)
+			(uuid "6d802053-dd3b-4cea-94aa-81f7ad9a293e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 190.5 180)
+			(uuid "8331fb59-684e-4ac2-98ba-47c5d22560ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "24")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 82.55)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5789c0d6-d2d7-434f-8f47-c4aeb28d4ed4")
+		(property "Sheetname" "neopixel15"
+			(at 42.164 81.026 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 93.472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 83.82 180)
+			(uuid "7ddae8d8-8516-45d1-a1da-f1e91ef09798")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 86.36 180)
+			(uuid "dc599b4b-6042-45ae-a4a9-e03406f71807")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 88.9 180)
+			(uuid "298d3f91-b17a-4e03-a307-2d650390d5e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 91.44 180)
+			(uuid "04e07194-e29e-4db5-8a05-3a9aea67c695")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "18")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 66.04)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5d046156-0bbb-4ff8-95e0-b35e5140e558")
+		(property "Sheetname" "neopixel14"
+			(at 42.164 64.516 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 76.962 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 67.31 180)
+			(uuid "387a374f-3d27-487b-b28b-b8723b9984bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 69.85 180)
+			(uuid "22f7527e-bcd3-447e-ba87-42b27e69ac46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 72.39 180)
+			(uuid "6270f940-1305-4b03-8503-bae0088f6f3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 74.93 180)
+			(uuid "926ea887-7965-4abb-9d3a-f17d3ac2c596")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "17")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 115.57)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "664e6bfa-14a3-49f2-8475-8f6e3b8cd613")
+		(property "Sheetname" "neopixel41"
+			(at 92.964 114.046 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 116.84 180)
+			(uuid "2d222dc6-52b4-4a99-9dc1-4a89ae19311b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 119.38 180)
+			(uuid "0e3a9f40-977d-42df-8d65-4ffc231081b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 121.92 180)
+			(uuid "8839bcc1-bdea-4075-94d7-6efa611721d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 124.46 180)
+			(uuid "c3269359-547c-4096-be53-6d3bf3342c50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "44")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 66.04)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "67b284b5-dfc0-4a5f-a99e-44ef054b50f3")
+		(property "Sheetname" "neopixel26"
+			(at 67.564 64.516 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 76.962 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 67.31 180)
+			(uuid "c1409534-0271-4ed1-aad8-09b578fef799")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 69.85 180)
+			(uuid "a08ac045-56fd-4979-aa27-a99f9fa27c3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 72.39 180)
+			(uuid "33bd64f0-c13d-4a7e-8b19-552b9d6f2540")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 74.93 180)
+			(uuid "a646ea02-934e-40fb-827c-42d7b708caef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "29")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 19.05)
+		(size 12.7 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "699974b4-72bc-498e-82fe-98fd30505144")
+		(property "Sheetname" "neopixel0"
+			(at 19.812 17.526 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel0.kicad_sch"
+			(at 16.764 27.686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 20.32 180)
+			(uuid "b6966b2a-7b8a-4ac7-ad04-cdd81d0dfe40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 22.86 180)
+			(uuid "1282f1ac-5812-47d2-b2eb-d89552aabea1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 25.4 180)
+			(uuid "12b36099-a1c4-441d-b979-238c3de3d61c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 148.59)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6e812480-982b-45ec-878d-30beb0b33366")
+		(property "Sheetname" "neopixel8"
+			(at 16.764 147.066 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 159.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 149.86 180)
+			(uuid "1604d950-c59a-4f28-9ca2-efbca14957ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 152.4 180)
+			(uuid "b2568cc5-f239-4c25-8211-0ce1e9a0a412")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 154.94 180)
+			(uuid "6d784ad5-fdca-4330-b14f-03de65ac9d74")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 157.48 180)
+			(uuid "6beb25db-7b5e-4c50-97b5-3e227a567433")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 165.1)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "78c972f7-addd-420a-b687-b58b9e7f6cd6")
+		(property "Sheetname" "neopixel9"
+			(at 16.764 163.576 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 166.37 180)
+			(uuid "fefbed26-60fe-499c-912d-e2e02ec224c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 168.91 180)
+			(uuid "e1409a82-0060-429d-bfc7-9e8b43d9abd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 171.45 180)
+			(uuid "4a79579c-bd63-4eaf-a3b4-e6ef9d164e76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 173.99 180)
+			(uuid "f267c131-487c-4052-8da8-3f76e6f55c85")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 165.1)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7c2eb0f4-457e-4d1e-b8c7-a0432754ddfd")
+		(property "Sheetname" "neopixel32"
+			(at 67.564 163.576 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 166.37 180)
+			(uuid "64579dd8-6da3-4cfc-969f-524fbda89b0d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 168.91 180)
+			(uuid "91f591c8-1d59-43c1-a00e-a9675409cbe0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 171.45 180)
+			(uuid "1af4fdb0-2901-46df-adf6-58f95b12a17f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 173.99 180)
+			(uuid "227c35a6-d891-49f5-ad2e-c2b54ff10e6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "35")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 181.61)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "88373ccf-0605-4853-a1cd-6faadd58c479")
+		(property "Sheetname" "neopixel45"
+			(at 92.964 180.086 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 192.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 182.88 180)
+			(uuid "11b97d1d-db2a-4b25-b730-659ffca482c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 185.42 180)
+			(uuid "68b19a5d-8e99-4a20-95f9-61be45467f81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 187.96 180)
+			(uuid "b646b737-454c-4d76-af6b-97919099ee2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 190.5 180)
+			(uuid "94477b4e-4b9f-46a4-ba72-0b265fccdf06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "48")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 132.08)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "898f55dc-86e5-4242-a856-c61f9778434d")
+		(property "Sheetname" "neopixel7"
+			(at 16.764 130.556 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 143.002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 133.35 180)
+			(uuid "b5b751fb-e9a6-4278-9b63-a5ab8b0a7be4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 135.89 180)
+			(uuid "b6ea4539-a93f-4fea-8fa3-627630a0b2f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 138.43 180)
+			(uuid "9ac7b43f-3a4e-4190-8fab-ebe34ad1d264")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 140.97 180)
+			(uuid "88aa5d07-50a2-4fba-bce1-2d9184aacd49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 99.06)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8e441a77-e514-4ae5-836f-6b7d54ccda3b")
+		(property "Sheetname" "neopixel5"
+			(at 16.764 97.536 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 100.33 180)
+			(uuid "80a57e36-6209-44be-8bce-893890cfae12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 102.87 180)
+			(uuid "37795cbb-4894-4edf-9859-a6bf00ade61b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 105.41 180)
+			(uuid "9e65364a-60dd-47ed-98af-8647c8c0e45a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 107.95 180)
+			(uuid "296f1e54-9840-45b5-a910-466285d23158")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 214.63)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "937f378c-2167-4fe6-9e92-566e6d5304e0")
+		(property "Sheetname" "neopixel35"
+			(at 67.564 213.106 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 225.552 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 215.9 180)
+			(uuid "92c8ef3a-1a08-4d1f-94e1-982e90b04098")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 218.44 180)
+			(uuid "d63b2f37-a97b-45b6-b53e-cf9b3a648e31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 220.98 180)
+			(uuid "75c73638-6d2d-424a-8b89-854dee899144")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 223.52 180)
+			(uuid "6c4ec2af-f0ad-49ea-9962-5b6e83f7ca73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "38")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 49.53)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "943a095b-efec-45be-8b09-e29752faea7b")
+		(property "Sheetname" "neopixel37"
+			(at 92.964 48.006 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 50.8 180)
+			(uuid "a246fc4c-8781-4375-9dce-91c586c43495")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 53.34 180)
+			(uuid "10c4e74a-ebba-4a32-b72c-8c36ac7f31b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 55.88 180)
+			(uuid "72c92a58-f05b-4f3f-965e-614e5b12f6fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 58.42 180)
+			(uuid "ad1f6d22-db3b-47e6-a984-4a2905b65816")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "40")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 198.12)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "974a12a0-e8cb-4963-b035-0dc2af2994f6")
+		(property "Sheetname" "neopixel34"
+			(at 67.564 196.596 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 209.042 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 199.39 180)
+			(uuid "e77d1dc3-b074-4cc2-96f6-dd0527deea00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 201.93 180)
+			(uuid "e5a3db4e-a35b-431e-9c25-a13c8558cd8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 204.47 180)
+			(uuid "f71d2324-248f-4dcf-b510-4294075c5f5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 207.01 180)
+			(uuid "bcb625a2-0b9f-4263-b3e7-2e6093884258")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "37")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 165.1)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b23158a0-d9cc-42de-9184-52cde2f0709e")
+		(property "Sheetname" "neopixel20"
+			(at 42.164 163.576 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 176.022 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 166.37 180)
+			(uuid "6e319ddc-08c8-4426-ab91-9c6b6c8e6f86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 168.91 180)
+			(uuid "d3ee2240-030f-44f0-bbf2-38d81b95fce0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 171.45 180)
+			(uuid "685fdd5f-07bd-4afc-98bc-cb0eaeb9b24a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 173.99 180)
+			(uuid "d18bb665-576e-40c7-a021-797d42a47e7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "23")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 132.08)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b6b00b3e-4d60-4a05-a34a-537b4ce7c8ed")
+		(property "Sheetname" "neopixel42"
+			(at 92.964 130.556 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 143.002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 133.35 180)
+			(uuid "e24af5c5-05ca-44c9-b42e-6eb34af61351")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 135.89 180)
+			(uuid "f1235329-9aaf-4444-b1e9-8ac6f48067a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 138.43 180)
+			(uuid "e0261fce-46d7-48a3-a848-a009374e8418")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 140.97 180)
+			(uuid "890d44f4-486e-4bfa-968e-f0cc00552b71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "45")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 148.59)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ba750096-667f-4a57-9dff-2b07181d4124")
+		(property "Sheetname" "neopixel31"
+			(at 67.564 147.066 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 159.512 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 149.86 180)
+			(uuid "ae474330-5c83-44e9-aa50-962471f721c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 152.4 180)
+			(uuid "84e472b7-2091-480c-af84-2c0610bae3e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 154.94 180)
+			(uuid "3ed34d43-f5c7-4913-92fd-5bed8f9451e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 157.48 180)
+			(uuid "2061f9f9-ba28-4f94-940d-b3fe1fba56c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "34")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 132.08)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bb209db7-f211-40be-a08c-b3eb798e96c2")
+		(property "Sheetname" "neopixel30"
+			(at 67.564 130.556 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 143.002 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 133.35 180)
+			(uuid "bd670a76-5d67-4602-a746-936ea4becc8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 135.89 180)
+			(uuid "deda3dc1-16d0-42db-859d-1522480de4fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 138.43 180)
+			(uuid "f3d3b1fe-aadf-4a0a-953e-ea429ba04fe8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 140.97 180)
+			(uuid "a28c77c2-e32e-495a-9e40-88144648e530")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "33")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 49.53)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bcbce54b-8ead-4828-8030-a67b10958fd3")
+		(property "Sheetname" "neopixel13"
+			(at 42.164 48.006 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 60.452 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 50.8 180)
+			(uuid "39a20020-78b7-4ded-bdbc-4270c0ce768f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 53.34 180)
+			(uuid "c413b761-8664-42e9-b294-07095ccaf4bf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 55.88 180)
+			(uuid "e9f49bdf-17d7-447e-80f0-9a8390598b7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 58.42 180)
+			(uuid "1316d05f-9880-44b3-8d54-1f7d1c90a6d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "16")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 33.02)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c0819e2a-a9b7-44cc-8db7-208413bf5051")
+		(property "Sheetname" "neopixel1"
+			(at 16.764 31.496 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 34.29 180)
+			(uuid "d1f7d5ff-178b-475e-b532-8616cf3c0e1e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 36.83 180)
+			(uuid "bace3eaa-c6b5-467c-baec-a3e4f699b919")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 39.37 180)
+			(uuid "e4149cbb-958a-46b0-a325-5441d1339c24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 41.91 180)
+			(uuid "eca421b9-6cf0-436e-9c44-d8f6c5977f4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 99.06)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c8e52b9a-57f6-43a0-8eca-9f270be6f1c9")
+		(property "Sheetname" "neopixel16"
+			(at 42.164 97.536 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 100.33 180)
+			(uuid "c6302521-538b-41ad-864a-8c8db0f727a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 102.87 180)
+			(uuid "a7293fc8-1527-4a8d-b64e-2d39322318cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 105.41 180)
+			(uuid "03e1b6ed-4243-411b-9cb3-e9e2baae83e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 107.95 180)
+			(uuid "b00a4256-5c08-428b-96c0-5d4469370fb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 214.63)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d4155aa0-9178-4524-977b-4784ec277ba2")
+		(property "Sheetname" "neopixel23"
+			(at 42.164 213.106 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 225.552 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 215.9 180)
+			(uuid "6fde9c6f-bd70-441f-8296-0cc3f030e28a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 218.44 180)
+			(uuid "aae5772f-3770-4446-aaf4-eef4de81f8b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 220.98 180)
+			(uuid "235b4289-9dc2-4069-9707-f6e1bf79efa7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 223.52 180)
+			(uuid "e6c78682-2e3a-468a-9bd5-5e9efb65f3af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "26")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 115.57)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d6d3ee69-d2de-4fef-bfe9-12c98374239d")
+		(property "Sheetname" "neopixel29"
+			(at 67.564 114.046 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 116.84 180)
+			(uuid "3144bda0-2000-43f0-8947-d0362041bb30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 119.38 180)
+			(uuid "c0d435a3-cf70-48e2-a890-c40e8d705a7f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 121.92 180)
+			(uuid "45b09e1a-5d85-4a64-927f-c9237b1de466")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 124.46 180)
+			(uuid "d460a7e2-ba70-492d-8ee2-aa6284517abd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "32")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 82.55)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dd43feb6-629b-482b-88b9-bc161ec0c782")
+		(property "Sheetname" "neopixel39"
+			(at 92.964 81.026 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 93.472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 83.82 180)
+			(uuid "ee44dc00-7b07-4267-97e4-e3cc3f862b49")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 86.36 180)
+			(uuid "1bd17e83-e09a-4e41-bc8d-7e48eb64cba2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 88.9 180)
+			(uuid "f40b95bb-6392-4758-9bbc-0a8e2403650b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 91.44 180)
+			(uuid "3bf03f0c-c820-4c7e-aca3-a32bb11934eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "42")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 78.74 33.02)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e13c1240-7746-4dff-b560-755cd06c6cad")
+		(property "Sheetname" "neopixel24"
+			(at 67.564 31.496 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 68.834 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 78.74 34.29 180)
+			(uuid "ccbcf6d8-40ab-409a-a456-73d6b247d687")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 78.74 36.83 180)
+			(uuid "a97583bd-69ad-448c-b81d-e453c680acd5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 78.74 39.37 180)
+			(uuid "3d881247-be71-48b5-a81e-4e89f3c695ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 78.74 41.91 180)
+			(uuid "ce4dcd95-f192-43a9-85ff-c85565c074f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "27")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 198.12)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e1a4b355-9215-4661-8368-1e9696b49555")
+		(property "Sheetname" "neopixel11"
+			(at 16.764 196.596 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 209.042 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 199.39 180)
+			(uuid "50871df1-d2fe-4b6c-80b3-251e9c8d3c50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 201.93 180)
+			(uuid "d532bff0-174c-4b8e-b6a9-2dc99f5fb628")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 204.47 180)
+			(uuid "839d9741-e21e-4997-905c-06c35af67e6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 207.01 180)
+			(uuid "8ab0dacf-d373-4211-b70e-ed4283f32527")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 66.04)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e53c80d9-ec8f-40d4-81b1-377db9cce592")
+		(property "Sheetname" "neopixel38"
+			(at 92.964 64.516 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 76.962 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 67.31 180)
+			(uuid "d76dafd6-e26d-4e42-8965-c88f70a0e88e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 69.85 180)
+			(uuid "0ff09039-92ce-4376-a08c-985a34a89666")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 72.39 180)
+			(uuid "1d5ca178-d246-419e-8bb8-d84f50e37ca7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 74.93 180)
+			(uuid "d89c5682-cff3-4e61-a528-2609ae82bac8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "41")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 99.06)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ea491ac8-468c-40f1-8e8a-dc2119b43b71")
+		(property "Sheetname" "neopixel40"
+			(at 92.964 97.536 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 94.234 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 104.14 100.33 180)
+			(uuid "f4f6d4f6-531e-4f17-a21d-f07d4e99ba28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 104.14 102.87 180)
+			(uuid "a9c1a0cf-babf-4fd3-a0ff-e8847f67beda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 104.14 105.41 180)
+			(uuid "65044002-9b47-4f7b-a8e3-e899da4ed6ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 104.14 107.95 180)
+			(uuid "4f2b98f2-a7ad-4d13-88fd-739ab55d03c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "43")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 53.34 33.02)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ec9785f6-8798-4cb8-8fef-fa588a414d52")
+		(property "Sheetname" "neopixel12"
+			(at 42.164 31.496 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 43.434 43.942 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 53.34 34.29 180)
+			(uuid "b90b3924-cca7-45e3-bdbb-b0ba21175ec0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 53.34 36.83 180)
+			(uuid "54993fbd-428e-451e-b6e6-f812de724288")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 53.34 39.37 180)
+			(uuid "85ed5e80-f5bc-4852-bcd3-e2c80b27187d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 53.34 41.91 180)
+			(uuid "70e282cd-3882-4554-9494-d9f94812bd62")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "15")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 82.55)
+		(size 12.7 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f6484f04-5c76-4bf7-9430-7d6d0e1f8485")
+		(property "Sheetname" "neopixel4"
+			(at 16.764 81.026 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "neopixel.kicad_sch"
+			(at 18.034 93.472 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DI" input
+			(at 27.94 83.82 180)
+			(uuid "f1b9e5bf-ca09-46e1-a1a1-1ff4d32d637a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DO" input
+			(at 27.94 86.36 180)
+			(uuid "91f6ec97-b65b-4770-8c46-ffacf7c64855")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BI" input
+			(at 27.94 88.9 180)
+			(uuid "b168ddd5-b3f2-4ed7-91f8-8563c47ff882")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BO" input
+			(at 27.94 91.44 180)
+			(uuid "456a6604-193d-4278-8ccb-2842bfd7f2f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Midi controller dev"
+				(path "/03bf1184-1713-4ea3-bad8-62911b7b34d3/424e5490-9d96-4992-8f0a-b0cc4d9b87cd"
+					(page "7")
+				)
+			)
+		)
+	)
+)
